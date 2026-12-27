@@ -53,6 +53,17 @@ python src/cifar10_cnn_classifier.py
 
 O script imprime o `summary()` da rede, mostra as curvas de acurácia por época e reporta a acurácia final no conjunto de teste.
 
+## Resultado obtido
+
+Uma execução completa de 50 épocas em CPU, com TensorFlow 2.22.1:
+
+| Conjunto | Acurácia |
+|---|---|
+| Teste (10.000 imagens) | **85,6%** |
+| Treino, na última época | 94,8% |
+
+A diferença entre treino e teste indica algum sobreajuste. O script não fixa a semente aleatória, então o valor varia um pouco a cada execução.
+
 ## Licença
 
 Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
