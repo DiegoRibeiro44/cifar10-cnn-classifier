@@ -52,3 +52,7 @@ python src/cifar10_cnn_classifier.py
 ## Resultado esperado
 
 O script imprime o `summary()` da rede, mostra as curvas de acurácia por época e reporta a acurácia final no conjunto de teste.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
